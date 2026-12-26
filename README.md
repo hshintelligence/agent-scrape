@@ -8,6 +8,8 @@
 [![Cloudflare Workers](https://img.shields.io/badge/runtime-Cloudflare%20Workers-F38020)](https://workers.cloudflare.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![hshintelligence/agent-scrape MCP server](https://glama.ai/mcp/servers/hshintelligence/agent-scrape/badges/score.svg)](https://glama.ai/mcp/servers/hshintelligence/agent-scrape)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hshintelligence-agent-scrape-8c5869ab/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hshintelligence-agent-scrape-8c5869ab)
+
 
 **Live:** [`agent-scrape.healingsunhaven.workers.dev`](https://agent-scrape.healingsunhaven.workers.dev)
 
